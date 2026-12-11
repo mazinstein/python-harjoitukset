@@ -59,3 +59,18 @@ Avaa selaimessa:
 - http://127.0.0.1:3000/translate/computer
 - http://127.0.0.1:3000/translate/piphi
 - http://127.0.0.1:3000/words
+
+### JS-moduuli 5
+
+[Avaa tehtävät selaimessa](https://mazinstein.github.io/python-harjoitukset/Ohjelmisto%202/JS_05/)
+
+Tein TV-sarjojen hakusovelluksen. Sovellus hakee tiedot TVMaze API:sta.
+Tehtävässä 2 tulokset näkyvät konsolissa ja tehtävässä 3 verkkosivulla.
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2 p
+- Tehtävä 2: 3 p
+- Tehtävä 3: 7 p
+
+**Yhteensä 12 p**
